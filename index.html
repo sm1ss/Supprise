@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Cute Surprise!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- Audio removed - no audio file available -->
+    <!-- <audio id="background-music" loop>
+        <source src="assets/background-music.mp3" type="audio/mpeg">
+    </audio> -->
+
+    <div class="container">
+
+        <div class="screen active" id="screen-1">
+            <img src="assets/TeddyHeart.png" alt="Teddy Heart" class="gif">
+            <h1>I have something special for you, Cutiepie ❤️</h1>
+            <button id="btn-1">Next</button>
+        </div>
+
+        <div class="screen" id="screen-2">
+            <h1>Are you alone?</h1>
+            <div class="button-group">
+                <button id="btn-yes">Yes</button>
+                <button id="btn-no">No</button>
+            </div>
+        </div>
+
+        <div class="screen" id="screen-3">
+            <h1>Be alone for a moment, this surprise is just for you 😉</h1>
+            <button id="btn-got-it">Got it!</button>
+        </div>
+
+        <div class="screen" id="screen-4">
+            <img src="assets/ComeTeddy.png" alt="Come Teddy" class="gif">
+            <h1>Come a little closer ✨💖</h1>
+            <button id="btn-closer-1">I'm closer</button>
+        </div>
+
+        <div class="screen" id="screen-5">
+            <h1>A bit more closer...</h1>
+            <button id="btn-closer-2">Even closer</button>
+        </div>
+
+        <div class="screen" id="screen-6">
+            <img src="assets/TeddyBalloon.png" alt="Teddy Balloon" class="gif">
+            <h1>Alright, your wait is over! Here's your surprise 🎁</h1>
+            <button id="btn-reveal">Reveal</button>
+        </div>
+
+    </div>
+
+        <div class="screen" id="screen-7">
+            <img id="surprise-gif" src="assets/CatsLove.gif" alt="Surprise!" style="width: 100%; height: 100%; object-fit: cover;">
+            <button id="btn-restart" style="position: absolute; top: 20px; right: 20px; z-index: 101;">Restart</button>
+        </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
